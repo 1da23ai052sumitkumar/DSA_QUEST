@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-candy-pink: #fc6c85;
+  --color-candy-blue: #4db8ff;
+  --color-candy-purple: #b161f3;
+  --color-candy-green: #51d960;
+  --color-candy-yellow: #ffd034;
+  --color-bg-dark: #0f172a;
+  --color-card-dark: #1e293b;
+
+  --animate-blob: blob 7s infinite;
+
+  @keyframes blob {
+    0% { transform: translate(0px, 0px) scale(1); }
+    33% { transform: translate(30px, -50px) scale(1.1); }
+    66% { transform: translate(-20px, 20px) scale(0.9); }
+    100% { transform: translate(0px, 0px) scale(1); }
+  }
+}
+
+body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-image: radial-gradient(circle at 15% 50%, rgba(252, 108, 133, 0.08), transparent 25%),
+                    radial-gradient(circle at 85% 30%, rgba(77, 184, 255, 0.08), transparent 25%),
+                    radial-gradient(circle at 50% 80%, rgba(177, 97, 243, 0.08), transparent 25%);
+}
+
+.glass-panel {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
